@@ -1,0 +1,17 @@
+﻿Build started 11/11/2016 9:28:01 AM.
+     1>Project "C:\Users\User_2\Documents\Visual Studio 2015\Projects\WOF\ingester\ingester.vcxproj" on node 2 (Build target(s)).
+     1>InitializeBuildStatus:
+         Creating "C:\Users\User_2\Documents\Visual Studio 2015\Projects\WOF\ingester\obj\x64\Release\ingester.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+       _ValidateValidArchitecture:
+         Validating architecture
+         Current project architecture 'x64' is compatible with the remote system architecture 'x64' ('x64').
+       _ValidateSources:
+         Validating sources
+       _CopySources:
+         Copying sources remotely to '192.168.9.129'
+     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V140\Application Type\Linux\1.0\Linux.Common.targets(88,5): error : Could not connect to the remote system. Please verify your connection settings, and that your machine is on the network and reachable.
+     1>Done Building Project "C:\Users\User_2\Documents\Visual Studio 2015\Projects\WOF\ingester\ingester.vcxproj" (Build target(s)) -- FAILED.
+
+Build FAILED.
+
+Time Elapsed 00:00:15.64

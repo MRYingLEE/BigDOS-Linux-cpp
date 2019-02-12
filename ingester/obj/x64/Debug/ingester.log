@@ -1,0 +1,232 @@
+﻿Build started 10/20/2016 2:42:31 PM.
+     1>Project "C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\ingester.vcxproj" on node 2 (Rebuild target(s)).
+     1>_RemoteClean:
+         Cleaning remote project directory
+       InitializeBuildStatus:
+         Creating "C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\obj\x64\Debug\ingester.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+       _ValidateValidArchitecture:
+         Validating architecture
+         Current project architecture 'x64' is compatible with the remote system architecture 'x64' ('x64').
+       _ValidateSources:
+         Validating sources
+       _CopySources:
+         Copying sources remotely to '192.168.9.129'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\fuse_opt.c' to '/home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\cityhash-1.1.1\src\city.cc' to '/home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\Main.cpp' to '/home/yinglee/projects/ingester/Main.cpp'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\objectfs\objectfs_opt.cpp' to '/home/yinglee/projects/ingester/objectfs/objectfs_opt.cpp'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\CTPL-master\ctpl.h' to '/home/yinglee/projects/ingester/CTPL-master/ctpl.h'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\CTPL-master\ctpl_stl.h' to '/home/yinglee/projects/ingester/CTPL-master/ctpl_stl.h'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\config.h' to '/home/yinglee/projects/ingester/fuse2.9.7/config.h'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\fuse_misc.h' to '/home/yinglee/projects/ingester/fuse2.9.7/fuse_misc.h'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\fuse_opt.h' to '/home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.h'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\cityhash-1.1.1\src\city.h' to '/home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.h'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\cityhash-1.1.1\src\citycrc.h' to '/home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/citycrc.h'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\src\city_hasher.hh' to '/home/yinglee/projects/ingester/libcuckoo/src/city_hasher.hh'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\src\cuckoohash_config.hh' to '/home/yinglee/projects/ingester/libcuckoo/src/cuckoohash_config.hh'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\src\cuckoohash_map.hh' to '/home/yinglee/projects/ingester/libcuckoo/src/cuckoohash_map.hh'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\src\cuckoohash_util.hh' to '/home/yinglee/projects/ingester/libcuckoo/src/cuckoohash_util.hh'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\src\default_hasher.hh' to '/home/yinglee/projects/ingester/libcuckoo/src/default_hasher.hh'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\src\lazy_array.hh' to '/home/yinglee/projects/ingester/libcuckoo/src/lazy_array.hh'
+         Copying file 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\objectfs\objectfs_opt.h' to '/home/yinglee/projects/ingester/objectfs/objectfs_opt.h'
+       ClCompile:
+         Starting remote build
+         Compiling sources:
+         Invoking g++
+         g++ -c -x c /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c -g2 -gdwarf-2 -o "/home/yinglee/projects/ingester/obj/x64/Debug/fuse_opt.o" -Wall -Wswitch -W"no-deprecated-declarations" -W"empty-body" -Wconversion -W"return-type" -Wparentheses -W"no-pointer-sign" -W"no-format" -Wuninitialized -W"unreachable-code" -W"unused-function" -W"unused-value" -W"unused-variable" -O0 -fno-strict-aliasing -fno-omit-frame-pointer -fthreadsafe-statics -fexceptions -frtti -std=c11 -D_FILE_OFFSET_BITS=64
+         fuse_opt.c
+         cc1: warning: command line option ‘-fthreadsafe-statics’ is valid for C++/ObjC++ but not for C
+         cc1: warning: command line option ‘-frtti’ is valid for C++/ObjC++ but not for C
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c: In function ‘fuse_opt_add_arg’:
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c:57:11: warning: implicit declaration of function ‘strdup’ [-Wimplicit-function-declaration]
+           newarg = strdup(arg);
+                    ^
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c:57:9: warning: assignment makes pointer from integer without a cast [-Wint-conversion]
+           newarg = strdup(arg);
+                  ^
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c:61:49: warning: conversion to ‘long unsigned int’ from ‘int’ may change the sign of the result [-Wsign-conversion]
+           newargv = realloc(args->argv, (args->argc + 2) * sizeof(char *));
+                                                          ^
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c: In function ‘fuse_opt_insert_arg_common’:
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c:84:19: warning: conversion to ‘long unsigned int’ from ‘int’ may change the sign of the result [-Wsign-conversion]
+             sizeof(char *) * (args->argc - pos - 1));
+                            ^
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c: In function ‘add_opt_common’:
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c:119:20: warning: conversion to ‘unsigned int’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+           unsigned oldlen = *opts ? strlen(*opts) : 0;
+                             ^
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c: In function ‘match_template’:
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c:175:15: warning: conversion to ‘int’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+           int arglen = strlen(arg);
+                        ^
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c:179:14: warning: conversion to ‘int’ from ‘long int’ may alter its value [-Wconversion]
+            int tlen = sep - t;
+                       ^
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c:182:41: warning: conversion to ‘size_t {aka long unsigned int}’ from ‘int’ may change the sign of the result [-Wsign-conversion]
+            if (arglen >= tlen && strncmp(arg, t, tlen) == 0) {
+                                                  ^
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c:183:12: warning: conversion to ‘unsigned int’ from ‘long int’ may alter its value [-Wconversion]
+             *sepp = sep - t;
+                     ^
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c: In function ‘process_opt_param’:
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c:214:16: warning: initialization makes pointer from integer without a cast [-Wint-conversion]
+            char *copy = strdup(param);
+                         ^
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c: In function ‘process_real_option_group’:
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c:317:13: warning: conversion to ‘char’ from ‘int’ may alter its value [-Wconversion]
+               *d++ = (s[0] - '0') * 0100 +
+                      ^
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c: In function ‘process_option_group’:
+         /home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c:337:15: warning: initialization makes pointer from integer without a cast [-Wint-conversion]
+           char *copy = strdup(opts);
+                        ^
+         
+     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V140\Application Type\Linux\1.0\Linux.Common.targets(245,5): warning : command line option ‘-fthreadsafe-statics’ is valid for C++/ObjC++ but not for C
+     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V140\Application Type\Linux\1.0\Linux.Common.targets(245,5): warning : command line option ‘-frtti’ is valid for C++/ObjC++ but not for C
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\fuse_opt.c(57,11): warning : implicit declaration of function ‘strdup’ [-Wimplicit-function-declaration]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\fuse_opt.c(57,9): warning : assignment makes pointer from integer without a cast [-Wint-conversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\fuse_opt.c(61,49): warning : conversion to ‘long unsigned int’ from ‘int’ may change the sign of the result [-Wsign-conversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\fuse_opt.c(84,19): warning : conversion to ‘long unsigned int’ from ‘int’ may change the sign of the result [-Wsign-conversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\fuse_opt.c(119,20): warning : conversion to ‘unsigned int’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\fuse_opt.c(175,15): warning : conversion to ‘int’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\fuse_opt.c(179,14): warning : conversion to ‘int’ from ‘long int’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\fuse_opt.c(182,41): warning : conversion to ‘size_t {aka long unsigned int}’ from ‘int’ may change the sign of the result [-Wsign-conversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\fuse_opt.c(183,12): warning : conversion to ‘unsigned int’ from ‘long int’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\fuse_opt.c(214,16): warning : initialization makes pointer from integer without a cast [-Wint-conversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\fuse_opt.c(317,13): warning : conversion to ‘char’ from ‘int’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\fuse2.9.7\fuse_opt.c(337,15): warning : initialization makes pointer from integer without a cast [-Wint-conversion]
+         Done compiling '/home/yinglee/projects/ingester/fuse2.9.7/fuse_opt.c'
+         Copying file '/home/yinglee/projects/ingester/obj/x64/Debug/fuse_opt.o' to 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\obj\x64\Debug\fuse_opt.o'
+         Invoking g++
+         g++ -c -x c++ "/home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc" -g2 -gdwarf-2 -o "/home/yinglee/projects/ingester/obj/x64/Debug/city.o" -Wall -Wswitch -W"no-deprecated-declarations" -W"empty-body" -Wconversion -W"return-type" -Wparentheses -W"no-format" -Wuninitialized -W"unreachable-code" -W"unused-function" -W"unused-value" -W"unused-variable" -O0 -fno-strict-aliasing -fno-omit-frame-pointer -fthreadsafe-statics -fexceptions -frtti -std=c++11 -D_FILE_OFFSET_BITS=64
+         city.cc
+         /home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc: In function ‘uint32 Hash32Len13to24(const char*, size_t)’:
+         /home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc:147:14: warning: conversion to ‘uint32 {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+            uint32 h = len;
+                       ^
+         /home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc: In function ‘uint32 Hash32Len0to4(const char*, size_t)’:
+         /home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc:155:21: warning: comparison between signed and unsigned integer expressions [-Wsign-compare]
+            for (int i = 0; i < len; i++) {
+                              ^
+         /home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc:160:32: warning: conversion to ‘uint32 {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+            return fmix(Mur(b, Mur(len, c)));
+                                         ^
+         /home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc: In function ‘uint32 Hash32Len5to12(const char*, size_t)’:
+         /home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc:164:14: warning: conversion to ‘uint32 {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+            uint32 a = len, b = len * 5, c = 9, d = b;
+                       ^
+         /home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc:164:29: warning: conversion to ‘uint32 {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+            uint32 a = len, b = len * 5, c = 9, d = b;
+                                      ^
+         /home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc: In function ‘uint32 CityHash32(const char*, size_t)’:
+         /home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc:179:14: warning: conversion to ‘uint32 {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+            uint32 h = len, g = c1 * len, f = g;
+                       ^
+         /home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc:179:28: warning: conversion to ‘uint32 {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+            uint32 h = len, g = c1 * len, f = g;
+                                     ^
+         /home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc: In function ‘uint64 HashLen0to16(const char*, size_t)’:
+         /home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc:284:50: warning: conversion to ‘uint32 {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+              uint32 z = len + (static_cast<uint32>(c) << 2);
+                                                           ^
+         
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\cityhash-1.1.1\src\city.cc(147,14): warning : conversion to ‘uint32 {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\cityhash-1.1.1\src\city.cc(155,21): warning : comparison between signed and unsigned integer expressions [-Wsign-compare]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\cityhash-1.1.1\src\city.cc(160,32): warning : conversion to ‘uint32 {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\cityhash-1.1.1\src\city.cc(164,14): warning : conversion to ‘uint32 {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\cityhash-1.1.1\src\city.cc(164,29): warning : conversion to ‘uint32 {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\cityhash-1.1.1\src\city.cc(179,14): warning : conversion to ‘uint32 {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\cityhash-1.1.1\src\city.cc(179,28): warning : conversion to ‘uint32 {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\libcuckoo\cityhash-1.1.1\src\city.cc(284,50): warning : conversion to ‘uint32 {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+         Done compiling '/home/yinglee/projects/ingester/libcuckoo/cityhash-1.1.1/src/city.cc'
+         Copying file '/home/yinglee/projects/ingester/obj/x64/Debug/city.o' to 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\obj\x64\Debug\city.o'
+         Invoking g++
+         g++ -c -x c++ /home/yinglee/projects/ingester/Main.cpp -g2 -gdwarf-2 -o "/home/yinglee/projects/ingester/obj/x64/Debug/Main.o" -Wall -Wswitch -W"no-deprecated-declarations" -W"empty-body" -Wconversion -W"return-type" -Wparentheses -W"no-format" -Wuninitialized -W"unreachable-code" -W"unused-function" -W"unused-value" -W"unused-variable" -O0 -fno-strict-aliasing -fno-omit-frame-pointer -fthreadsafe-statics -fexceptions -frtti -std=c++11 -D_FILE_OFFSET_BITS=64
+         Main.cpp
+         /home/yinglee/projects/ingester/Main.cpp: In function ‘void parts_done(int, long unsigned int, off_t, size_t, partInfo*)’:
+         /home/yinglee/projects/ingester/Main.cpp:196:19: warning: conversion to ‘int’ from ‘long unsigned int’ may alter its value [-Wconversion]
+            close(fileHandle);
+                            ^
+         /home/yinglee/projects/ingester/Main.cpp: In function ‘void UploadPart(int, long unsigned int, off_t, size_t, partInfo*)’:
+         /home/yinglee/projects/ingester/Main.cpp:223:50: warning: conversion to ‘int’ from ‘long unsigned int’ may alter its value [-Wconversion]
+           int res = pread(fileHandle, buffer, size, offset);
+                                                           ^
+         /home/yinglee/projects/ingester/Main.cpp:223:50: warning: conversion to ‘int’ from ‘ssize_t {aka long int}’ may alter its value [-Wconversion]
+         /home/yinglee/projects/ingester/Main.cpp: In function ‘void UploadFile(int, boost::filesystem::path, size_t, size_t)’:
+         /home/yinglee/projects/ingester/Main.cpp:274:45: warning: conversion to ‘int’ from ‘long unsigned int’ may alter its value [-Wconversion]
+           int res = pread(fileHandle, buffer, size, 0);
+                                                      ^
+         /home/yinglee/projects/ingester/Main.cpp:274:45: warning: conversion to ‘int’ from ‘ssize_t {aka long int}’ may alter its value [-Wconversion]
+         /home/yinglee/projects/ingester/Main.cpp:276:18: warning: conversion to ‘int’ from ‘long unsigned int’ may alter its value [-Wconversion]
+           close(fileHandle);
+                           ^
+         /home/yinglee/projects/ingester/Main.cpp: In function ‘int processFile(boost::filesystem::path, size_t)’:
+         /home/yinglee/projects/ingester/Main.cpp:344:24: warning: conversion to ‘uint32_t {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+            fileinfo->totalParts = totalparts;
+                                 ^
+         /home/yinglee/projects/ingester/Main.cpp:350:21: warning: comparison between signed and unsigned integer expressions [-Wsign-compare]
+            for (int i = 0; i < totalparts - 1; ++i)
+                              ^
+         /home/yinglee/projects/ingester/Main.cpp: In function ‘int main(int, char**)’:
+         /home/yinglee/projects/ingester/Main.cpp:422:18: warning: comparison with string literal results in unspecified behaviour [-Waddress]
+            if (argv[1] != "")
+                           ^
+         /home/yinglee/projects/ingester/Main.cpp: In function ‘int processFile(boost::filesystem::path, size_t)’:
+         /home/yinglee/projects/ingester/Main.cpp:380:1: warning: control reaches end of non-void function [-Wreturn-type]
+          }
+          ^
+         
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\Main.cpp(196,19): warning : conversion to ‘int’ from ‘long unsigned int’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\Main.cpp(223,50): warning : conversion to ‘int’ from ‘long unsigned int’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\Main.cpp(223,50): warning : conversion to ‘int’ from ‘ssize_t {aka long int}’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\Main.cpp(274,45): warning : conversion to ‘int’ from ‘long unsigned int’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\Main.cpp(274,45): warning : conversion to ‘int’ from ‘ssize_t {aka long int}’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\Main.cpp(276,18): warning : conversion to ‘int’ from ‘long unsigned int’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\Main.cpp(344,24): warning : conversion to ‘uint32_t {aka unsigned int}’ from ‘size_t {aka long unsigned int}’ may alter its value [-Wconversion]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\Main.cpp(350,21): warning : comparison between signed and unsigned integer expressions [-Wsign-compare]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\Main.cpp(422,18): warning : comparison with string literal results in unspecified behaviour [-Waddress]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\Main.cpp(380,1): warning : control reaches end of non-void function [-Wreturn-type]
+         Done compiling '/home/yinglee/projects/ingester/Main.cpp'
+         Copying file '/home/yinglee/projects/ingester/obj/x64/Debug/Main.o' to 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\obj\x64\Debug\Main.o'
+         Invoking g++
+         g++ -c -x c++ /home/yinglee/projects/ingester/objectfs/objectfs_opt.cpp -g2 -gdwarf-2 -o "/home/yinglee/projects/ingester/obj/x64/Debug/objectfs_opt.o" -Wall -Wswitch -W"no-deprecated-declarations" -W"empty-body" -Wconversion -W"return-type" -Wparentheses -W"no-format" -Wuninitialized -W"unreachable-code" -W"unused-function" -W"unused-value" -W"unused-variable" -O0 -fno-strict-aliasing -fno-omit-frame-pointer -fthreadsafe-statics -fexceptions -frtti -std=c++11 -D_FILE_OFFSET_BITS=64
+         objectfs_opt.cpp
+         /home/yinglee/projects/ingester/objectfs/objectfs_opt.cpp: In function ‘void init_global_config(char*)’:
+         /home/yinglee/projects/ingester/objectfs/objectfs_opt.cpp:68:31: warning: ISO C++ forbids converting a string constant to ‘char*’ [-Wwrite-strings]
+           ofs_global_conf.cassandra_ip = "127.0.0.1";
+                                        ^
+         /home/yinglee/projects/ingester/objectfs/objectfs_opt.cpp:76:29: warning: ISO C++ forbids converting a string constant to ‘char*’ [-Wwrite-strings]
+           ofs_global_conf.name_space = "objectfs";
+                                      ^
+         /home/yinglee/projects/ingester/objectfs/objectfs_opt.cpp: In function ‘std::string check_global_config()’:
+         /home/yinglee/projects/ingester/objectfs/objectfs_opt.cpp:99:14: warning: unused variable ‘stbuf’ [-Wunused-variable]
+           struct stat stbuf;
+                       ^
+         In file included from /home/yinglee/projects/ingester/objectfs/objectfs_opt.cpp:1:0:
+         /home/yinglee/projects/ingester/objectfs/objectfs_opt.h: At global scope:
+         /home/yinglee/projects/ingester/objectfs/objectfs_opt.h:140:24: warning: ‘ofs_opts’ defined but not used [-Wunused-variable]
+          static struct fuse_opt ofs_opts[] = {
+                                 ^
+         
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\objectfs\objectfs_opt.cpp(68,31): warning : ISO C++ forbids converting a string constant to ‘char*’ [-Wwrite-strings]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\objectfs\objectfs_opt.cpp(76,29): warning : ISO C++ forbids converting a string constant to ‘char*’ [-Wwrite-strings]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\objectfs\objectfs_opt.cpp(99,14): warning : unused variable ‘stbuf’ [-Wunused-variable]
+     1>C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\objectfs\objectfs_opt.h(140,24): warning : ‘ofs_opts’ defined but not used [-Wunused-variable]
+         Done compiling '/home/yinglee/projects/ingester/objectfs/objectfs_opt.cpp'
+         Copying file '/home/yinglee/projects/ingester/obj/x64/Debug/objectfs_opt.o' to 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\obj\x64\Debug\objectfs_opt.o'
+       Link:
+         Linking objects
+         Invoking ld
+         g++ -o "/home/yinglee/projects/ingester/bin/x64/Debug/ingester" -Wl,--no-undefined -Wl,-z,relro -Wl,-z,now -Wl,-z,noexecstack -lpthread -lwos_cpp -lboost_filesystem -lboost_system /home/yinglee/projects/ingester/obj/x64/Debug/fuse_opt.o /home/yinglee/projects/ingester/obj/x64/Debug/city.o /home/yinglee/projects/ingester/obj/x64/Debug/Main.o /home/yinglee/projects/ingester/obj/x64/Debug/objectfs_opt.o
+         
+         Done linking, output file name: '/home/yinglee/projects/ingester/bin/x64/Debug/ingester'
+         Copying file '/home/yinglee/projects/ingester/bin/x64/Debug/ingester' to 'C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\bin\x64\Debug\ingester'
+         ingester.vcxproj -> C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\bin\x64\Debug\ingester
+       FinalizeBuildStatus:
+         Deleting file "C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\obj\x64\Debug\ingester.tlog\unsuccessfulbuild".
+         Touching "C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\obj\x64\Debug\ingester.tlog\ingester.lastbuildstate".
+     1>Done Building Project "C:\Users\User_2\Documents\Visual Studio 2015\Projects\OFS\ingester\ingester.vcxproj" (Rebuild target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:48.09
