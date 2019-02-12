@@ -1,5 +1,7 @@
 # BigDOS-Linux-cpp
 
+## BigDOS.pdf is the Product Whitepaper
+
 ## Cassandra script to create BigDOS application schema
 
 ```
@@ -78,6 +80,68 @@ insert into BigDOS_sys.BigDOS_groups (groupid, displayname,members, membernames 
 values (10001,'Common users',{10001},{'shenzhen'});
 ```
 
-## Product Whitepaper can be found at: 
-https://drive.google.com/open?id=0B0CNjRB_2n1GT2dERXJqdEtPRTQ 
 
+## Todo list
+```
+ //Coding Improvement--Robust
+ //To my surprise, try... catch structure cannot catch all exceptions. 
+ //If there is no detail check step by step, it is easy to meet a crash.
+// Exceptions aren't necessarily the reason for program crashes- segmentation faults, for example, aren't able to be caught with try / catch.
+// C++ try - catch blocks only handle C++ exceptions.Errors like segmentation faults are lower - level,
+// and try - catch ignores these events and behaves the same as if there was no try - catch block.
+// TODO: to make a Cassandra framework to call statement ,process exception.
+
+ //DONE TODO: to always use try exception structure to implement stability.
+ //DONE TODO: to catch wos exception: (std::exception subclass)
+ //TODO: when WOS/Cassandra is offline, try to reconnect and don't fail directly. Try to use local cache at first.
+ //TODO: Reconnect function and a special exeption of "not connected".
+//DONE: TODO: Memory leak checking
+//DONE TODO: to use ObjectHandle to avoid complex logical in 
+//DONE TODO: to make path2OID as part of cache in cql_with_cache
+//DONE: TODO: to make a attributes cache in cql_with_cache when readdir, 
+//TODO: to remove cache when an external command or TTL
+//DONE TODO: to confirm IO stream ptrs are auto free. And also free the ptrs when release!!!
+//TODO: to use multi contacts for Cassandra
+//TODO: to use tmp folder instaed of cached file, so that no parameter of file cache!
+//TODO: urgent! big change! save folder/file into the same table paths, maybe named as paths. New col: file_status int. Reasons: efficiency and easy coding.
+//DONE TODO: to change oid to targetpath 
+
+ //Coding Improvement-- style
+ //DONE TODO: To make fi->fh has more information built in. Maybe a structure {int high, int filehandle}
+ //DONE (Not necessary) TODO: To make FUSE and DOKANY have consistent interface to support user specific file attached information by alter source code of FUSE!
+ //TODO: to consist all return values: Success; Failed; NotMyJob;
+ //TODO: to consist file attributes API by using string and boost::filesystem  //This is not a good idea for there are too many low level operations
+ //TODO: to check using lstat/stat and other variants.
+ //DONE:TODO: to support direct delete if global config allows
+ //DONE: TODO: to add lock global config , TTL for readlock, writelock.(0 means no lock instead of lock forever)
+//TODO: to use official lock events!
+
+ //Coding Improvement--Performance
+ //TODO: to support OIDfs with length and timestamp, User assigned postfix is supported.
+ //TODO: thread safe by thread safe data structures (Partly done)
+//TODO: to use Cassandra Prepared Statements to improve performance (http://datastax.github.io/cpp-driver/topics/basics/prepared_statements/)
+//TODO: to make API based on boost::filesystem::path for all non-OID files, instead of const char*.
+//TODO: to make OID API based on WosOID instead of const char*.
+//TODO: to use write_buf, read_buf instead of write, read. so that to support splice copy.
+//TODO: to change the buf of FUSE in FUSE SOURCE CODE to 1M to be the same as that of WOS.
+
+ //Coding Improvement- Security
+ //TODO: to use Cassandra id-password to protect OID information.
+ //	HardLink is not supported due to cross file system boundaries, but symbolic (soft) link works!
+//TODO: to use cassandra login ID/Password as security checking when app starts
+
+ // nullptr will be returned when fails.
+//DONE TODO: urgent: Folders or not, mode or not?
+//DONE TODO: to add a name space parameter in main.
+//DONE TODO: to chekc oid_with_zero_length always when open.
+//TODO: to alter Objects by adding original_length (meaningful for reserved and zerolength file)
+
+
+// Pure tech
+//TODO: to seperate CassandraFS, FileLog, Access Control and other modules into external dynamic library.
+//TODO: to log ALL Cassandra and WOS exceptions and error messages.
+//TODO: To log Cassandra into system log
+//TODO: to define cassandra retry policy ( http://datastax.github.io/cpp-driver/topics/configuration/retry_policies/
+//TODO: to use linux error code (http://man7.org/linux/man-pages/man3/errno.3.html)
+
+```
