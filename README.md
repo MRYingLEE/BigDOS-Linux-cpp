@@ -145,3 +145,82 @@ values (10001,'Common users',{10001},{'shenzhen'});
 //TODO: to use linux error code (http://man7.org/linux/man-pages/man3/errno.3.html)
 
 ```
+
+## The Used Libs 
+```
+
+#define BigDOS_VERSION 			"1.5.1"
+
+#ifdef HAVE_CONFIG_H
+#include <config.h>
+#endif
+
+#ifdef linux
+/* For pread()/pwrite()/utimensat() */
+#define _XOPEN_SOURCE 700
+#endif
+
+#ifndef FUSE_USE_VERSION
+#define FUSE_USE_VERSION 29
+#endif
+
+#include <fuse.h> //LY: Critical Lib, the version must be checked carefully
+
+#include <string.h>
+#include <unistd.h>
+
+#include <stdio.h>      /* printf, scanf, NULL */
+#include <stdlib.h>     /* malloc, free, rand */
+
+#include <dirent.h>
+#include <errno.h>
+#include <sys/time.h>
+
+#ifndef HAVE_SETXATTR
+#define  HAVE_SETXATTR
+#endif
+
+
+#include <cstdio>
+#include <cstdlib>
+#include <stddef.h>
+#include <pthread.h>
+#include <vector>
+#include <wos_cluster.hpp>  //LY: WOS specific
+#include <wos_obj.hpp>  //LY: WOS specific
+
+#include <syslog.h>
+#include <limits.h>
+#include <exception>
+#include <map>
+#include <utility>
+#include <string>
+#include <iostream>
+#include <fstream>      // std::fstream
+#include "common.h"
+#include "cqlfs/cqlfs.h"
+//#include "linkfs/LinkFS.h"
+#include "localfs/LocalFS.h"
+#include "oidfs/OidFS.h"
+
+
+#include <boost/filesystem.hpp>
+
+#include <boost/format.hpp>
+//#include <boost/convert.hpp>
+#include <unistd.h>
+/* strrchr example */
+
+#include <boost/system/config.hpp>
+#include <boost/cstdint.hpp>
+#include <boost/assert.hpp>
+#include <boost/noncopyable.hpp>
+#include <boost/utility/enable_if.hpp>
+#include <ostream>
+#include <stdexcept>
+#include <boost/cerrno.hpp>
+
+#include <cuckoohash_map.hh>
+
+```
+
