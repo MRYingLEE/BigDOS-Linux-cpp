@@ -2,6 +2,7 @@
 
 ## Cassandra script to create BigDOS application schema
 
+```
 CREATE KEYSPACE BigDOS_sys WITH replication = {'class': 'SimpleStrategy', 'replication_factor': '1'}  AND durable_writes = true;
 
 CREATE TABLE BigDOS_sys.BigDOS_groups (
@@ -75,7 +76,7 @@ insert into BigDOS_sys.BigDOS_groups (groupid, displayname,members, membernames 
 values (0,'Managers',{0},{'Manager'});
 insert into BigDOS_sys.BigDOS_groups (groupid, displayname,members, membernames )
 values (10001,'Common users',{10001},{'shenzhen'});
-
+```
 
 ## Product Whitepaper can be found at: 
 https://drive.google.com/open?id=0B0CNjRB_2n1GT2dERXJqdEtPRTQ 
