@@ -1,0 +1,79 @@
+0. Environement
+	Any 64 bit linux OS. I tested on CentOS7.
+
+1. Basic Function
+	1.1 All basic file operations: create, read, write, delete, move and rename.
+	1.2 All applications, including shell, file explorer and any linux programs.
+
+	Known Limits: No hardlink, symbolic link file operations supported.
+	
+2. Usage
+	2.0. Start WOS cluster
+
+	2.1. Start Cassandra cluster
+		i.e. service cassandra start
+	
+	2.2. To initiate Cassandra (Only once just after intstallation)
+	i.e	cqlsh<schema.cql 
+
+	2.3 Start ObjectFS (An example)
+./ObjectFS ~/ofs -mc ~/ofs.meta -fc ~/ofs.file -c 127.0.0.1 -w 192.168.2.11 -p all -s -f -o big_writes &
+
+In this example
+	~/ofs 	      : The mount point folder. It's always empty. To check: ls ~/ofs -l
+	~/ofs.file    : The file cache folder. 
+	~/ofs.meta    : The meta cache folder.
+	192.168.2.10  : The Cassandra Cluster IP Address
+	192.168.2.11  : The WOS Cluster IP Address
+	
+	You may run 
+		ObjectFS --help
+	to check the detail of parameters.
+
+3. How to check all libraries are ready?
+ to use command: ldd ObjectFS
+
+An example is as the following:
+
+[yinglee@centos7 Release]$ ldd ObjectFS
+	linux-vdso.so.1 =>  (0x00007fffbc38f000)
+	libfuse.so.2 => /lib64/libfuse.so.2 (0x00007f1893e1d000)
+	libwos_cpp.so => /lib64/libwos_cpp.so (0x00007f189344f000)
+	libcassandra.so.2 => /lib64/libcassandra.so.2 (0x00007f1892f2f000)
+	libboost_system.so.1.53.0 => /lib64/libboost_system.so.1.53.0 (0x00007f1892d2b000)
+	libboost_filesystem.so.1.53.0 => /lib64/libboost_filesystem.so.1.53.0 (0x00007f1892b14000)
+	libstdc++.so.6 => /lib64/libstdc++.so.6 (0x00007f189280b000)
+	libm.so.6 => /lib64/libm.so.6 (0x00007f1892509000)
+	libgcc_s.so.1 => /lib64/libgcc_s.so.1 (0x00007f18922f3000)
+	libc.so.6 => /lib64/libc.so.6 (0x00007f1891f30000)
+	libpthread.so.0 => /lib64/libpthread.so.0 (0x00007f1891d14000)
+	libdl.so.2 => /lib64/libdl.so.2 (0x00007f1891b10000)
+	libcrypto.so.10 => /lib64/libcrypto.so.10 (0x00007f1891727000)
+	libxml2.so.2 => /lib64/libxml2.so.2 (0x00007f18913be000)
+	librt.so.1 => /lib64/librt.so.1 (0x00007f18911b6000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007f1894082000)
+	libuv.so.1 => /usr/local/lib/libuv.so.1 (0x00007f1890f93000)
+	libssl.so.10 (0x00007f1890d26000)
+	libz.so.1 => /lib64/libz.so.1 (0x00007f1890b0f000)
+	liblzma.so.5 => /lib64/liblzma.so.5 (0x00007f18908ea000)
+	libnsl.so.1 (0x00007f18906d1000)
+	libgssapi_krb5.so.2 (0x00007f1890484000)
+	libkrb5.so.3 (0x00007f189019f000)
+	libcom_err.so.2 (0x00007f188ff9a000)
+	libk5crypto.so.3 (0x00007f188fd68000)
+	libkrb5support.so.0 (0x00007f188fb59000)
+	libkeyutils.so.1 (0x00007f188f954000)
+	libresolv.so.2 (0x00007f188f73a000)
+	libselinux.so.1 => /lib64/libselinux.so.1 (0x00007f188f514000)
+	libpcre.so.1 => /lib64/libpcre.so.1 (0x00007f188f2b3000)
+
+
+	There should be "not found" library.
+
+	I suggest to put all library files in /lib64.
+
+
+4. How to stop ObjectFS?
+	sudo umount -l ~/ofs
+
+	Once you met a crash of ObjectFS, you MUST use the above command to stop ObjectFS before you restart.

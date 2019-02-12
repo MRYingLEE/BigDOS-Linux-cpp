@@ -1,0 +1,55 @@
+CREATE KEYSPACE BigDOS_app1 WITH replication = {'class': 'SimpleStrategy', 'replication_factor': '1'}  AND durable_writes = true;
+
+CREATE TABLE BigDOS_app1.paths (
+    parent_path text,
+    filename text,
+    filesize bigint,
+    mode int,
+	isreg boolean,
+	islink boolean,
+	isdir boolean,
+	isother boolean,
+    targetpath text,
+    ownergroup bigint,
+    owneruser bigint,
+	modified_at timestamp,
+	accessed_at timestamp,
+    created_at timestamp,
+	hardlinks int,
+    PRIMARY KEY (parent_path, filename)
+) ;
+
+CREATE TABLE BigDOS_app1.path_locks (
+    parent_path text,
+    filename text,
+    loginrole text,
+    lockid bigint,
+    time_stamp timestamp,
+    PRIMARY KEY (parent_path, filename)
+) ;
+CREATE INDEX path_locks_loginrole ON BigDOS_app1.path_locks (loginrole);
+
+CREATE TABLE BigDOS_app1.read_locks (
+    parent_path text,
+    filename text,
+    loginrole text,
+    lockid bigint,
+    time_stamp timestamp,
+    PRIMARY KEY ((parent_path, filename), loginrole, lockid)
+) ;
+CREATE INDEX loginrole_read ON BigDOS_app1.read_locks (loginrole);
+
+CREATE TABLE BigDOS_app1.write_locks (
+    parent_path text,
+    filename text,
+    loginrole text,
+    lockid bigint,
+    time_stamp timestamp,
+    PRIMARY KEY (parent_path, filename)
+);
+
+CREATE INDEX loginrole_write ON BigDOS_app1.write_locks (loginrole);
+
+CREATE TABLE BigDOS_app1.deleted_targets (
+    targetpath text PRIMARY KEY
+) ;
